@@ -2,9 +2,13 @@
 * **（一）报错特征**
 * AttributeError: module 'xxx' has no attribute 'xxx'
 * **（二）图片示例**
-* ![缺包报错](https://images.gitee.com/uploads/images/2020/0813/154102_34402df5_754634.png)
-* **（三）总结原因**
-* 该模块缺乏该包
-
-### 二、解决方案逻辑梳理
-* （一）
+1. 示例1：AttributeError: module 'torchvision' has no attribute 'CIFAR10'
+> ![缺包报错](https://images.gitee.com/uploads/images/2020/0813/154102_34402df5_754634.png)
+2. 示例2：AttributeError: module 'concurrent' has no attribute 'futures'
+* **（三）总结原因与解决方案逻辑梳理**
+1. 总结版：同名或包缺失
+> https://blog.csdn.net/weixin_35737303/article/details/80203586
+2. 该模块缺乏该包
+3. 脚本名字与脚本中引入的包名重合
+> https://blog.csdn.net/weixin_45189629/article/details/101270030
+> https://blog.csdn.net/gaifuxi9518/article/details/81038019
