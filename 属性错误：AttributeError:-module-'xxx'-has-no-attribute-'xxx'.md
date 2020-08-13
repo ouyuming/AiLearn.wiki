@@ -25,4 +25,7 @@
 1. 关联错误解决方案（执行后没效果）
 > https://blog.csdn.net/feiyihexin/article/details/87193109
 ### 二、真正问题：自己打错代码！！！
-* （一）务必定位出问题
+* （一）问题描述
+1. 路径打错，缺少dataset，导致编译器找不到路径
+2. 图片展示
+> ![缺少路径](https://images.gitee.com/uploads/images/2020/0813/173305_7cb90e6d_754634.png)
