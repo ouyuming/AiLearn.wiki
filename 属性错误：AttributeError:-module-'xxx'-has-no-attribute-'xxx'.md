@@ -7,9 +7,11 @@
 > AttributeError: module 'torchvision' has no attribute 'CIFAR10'
 
 > Cannot find reference 'CIFAR10' in '__init__.py'
-> ![两种错误合并](https://images.gitee.com/uploads/images/2020/0813/171545_3e50c854_754634.png)
+> ![两种错误合并](https://images.gitee.com/uploads/images/2020/0813/171904_1d46a8e1_754634.png)
 2. 示例2：
 > AttributeError: module 'concurrent' has no attribute 'futures'
+
+> Cannot find reference 'futures' in 'init.pyi'
 * **（三）总结原因与解决方案逻辑梳理**
 1. 总结版：同名或包缺失
 > https://blog.csdn.net/weixin_35737303/article/details/80203586
