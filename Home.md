@@ -1,1 +1,1 @@
-Welcome to the AiLearn wiki!
+记录自己入门人工智能的过程
